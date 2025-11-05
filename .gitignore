@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+*.vssscc
+*.vspscc
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]est[Rr]esult*/
+[Rr]elease/
+[Dd]ebug/
+
+# NuGet
+packages/
+project.lock.json
+*.nupkg
+.nuget/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider/JetBrains
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Other
+*.cache
+*.log
+*.tmp
